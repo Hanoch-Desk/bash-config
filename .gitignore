@@ -1,0 +1,15 @@
+# 历史与运行时文件
+.bash_history
+.bash_logout
+.python_history
+.lesshst
+.wget-hsts
+
+# 备份
+*.bak
+*.bak.*
+*.before-symlink
+
+# 本机私有（不提交）
+local.sh
+.local/
